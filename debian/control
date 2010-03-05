@@ -1,5 +1,5 @@
 Source: copyright-update
-Section: web
+Section: devel
 Priority: optional
 Maintainer: Jari Aalto <jari.aalto@cante.net>
 Build-Depends: debhelper (>= 7.1)
