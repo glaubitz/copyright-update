@@ -1,3 +1,9 @@
+copyright-update (2010.0307+git23ecad8-1) unstable; urgency=low
+
+  * New upstream release.
+
+ -- Jari Aalto <jari.aalto@cante.net>  Sun, 07 Mar 2010 15:23:51 +0200
+
 copyright-update (2010.0305+git802430a-1) unstable; urgency=low
 
   * Initial release (Closes: #571011).
