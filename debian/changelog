@@ -1,3 +1,17 @@
+copyright-update (2013.0525-1) unstable; urgency=low
+
+  * New upstream release.
+  * debian/control
+    - (Standards-Version): Update to 3.9.4.
+  * debian/copyright
+    - Update to Format 1.0.
+  * debian/compat
+    - Update to 9.
+  * debian/rules
+    - Simplify.
+
+ -- Jari Aalto <jari.aalto@cante.net>  Sat, 25 May 2013 10:21:18 +0300
+
 copyright-update (2010.0307+git23ecad8-2) unstable; urgency=low
 
   * debian/control
