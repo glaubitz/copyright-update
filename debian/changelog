@@ -1,3 +1,17 @@
+copyright-update (2016.1018-1) unstable; urgency=medium
+
+  * New upstream release.
+    - Use UTF-8 encoded copyright sign (Closes: 814751).
+      Patch thanks to Philipp Büttgenbach <philipp.buettgenbach@gmail.com>.
+  * debian/copyright
+    - (Source, X-Upstream-*): Update URLs.
+  * debian/control
+    - (Homepage): Update.
+    - (Standards-Version): Update to 3.9.8.
+    - (Vcs-*): Update to anonscm.debian.org.
+
+ -- Jari Aalto <jari.aalto@cante.net>  Tue, 18 Oct 2016 21:28:41 +0300
+
 copyright-update (2013.0602-1) unstable; urgency=low
 
   * New upstream release.
