@@ -1,7 +1,7 @@
 Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0
 Upstream-Name: copyright-update
 Upstream-Contact: Jari Aalto <jari.aalto@cante.net>
-Source: http://freshmeat.net/projects/copyright-update
+Source: https://github.com/jaalto/project--copyright-update
 X-Upstream-Vcs: git clone https://github.com/jaalto/project--copyright-update.git
 X-Upstream-Bugs: https://github.com/jaalto/project--copyright-update/issues
 
