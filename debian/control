@@ -3,10 +3,10 @@ Section: devel
 Priority: optional
 Maintainer: Jari Aalto <jari.aalto@cante.net>
 Build-Depends: debhelper (>= 9)
-Standards-Version: 3.9.4
-Vcs-Browser: http://anonscm.debian.org/gitweb/?p=collab-maint/copyright-update.git
-Vcs-Git: git://anonscm.debian.org/collab-maint/copyright-update.git
-Homepage: http://freshmeat.net/projects/copyright-update
+Standards-Version: 3.9.8
+Vcs-Browser: https://anonscm.debian.org/gitweb/?p=collab-maint/copyright-update.git
+Vcs-Git: https://anonscm.debian.org/git/collab-maint/copyright-update.git
+Homepage: https://freshmeat.net/projects/copyright-update
 
 Package: copyright-update
 Architecture: all
