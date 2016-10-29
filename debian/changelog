@@ -1,3 +1,12 @@
+copyright-update (2016.1018-2) unstable; urgency=medium
+
+  * debian/watch
+    - Fix "(...) the last attempt to use it for checking for newer
+      upstream versions failed with an error" by adding URL
+      to Github tags,
+
+ -- Jari Aalto <jari.aalto@cante.net>  Sat, 29 Oct 2016 18:35:19 +0300
+
 copyright-update (2016.1018-1) unstable; urgency=medium
 
   * New upstream release.
