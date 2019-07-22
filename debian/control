@@ -1,17 +1,18 @@
 Source: copyright-update
 Section: devel
 Priority: optional
-Maintainer: Jari Aalto <jari.aalto@cante.net>
-Build-Depends: debhelper (>= 9)
-Standards-Version: 3.9.8
+Maintainer: Debian QA Group <packages@qa.debian.org>
+Build-Depends: debhelper-compat (= 12)
+Standards-Version: 4.4.0
 Vcs-Browser: https://anonscm.debian.org/gitweb/?p=collab-maint/copyright-update.git
 Vcs-Git: https://anonscm.debian.org/git/collab-maint/copyright-update.git
 Homepage: https://github.com/jaalto/project--copyright-update
 
 Package: copyright-update
 Architecture: all
+Multi-Arch: foreign
 Depends: ${misc:Depends}, ${perl:Depends}
 Description: update copyright information in files
- Update the copyright information in set of files, possibly
- recursively, matching content criteria. The updating affects
- copyright year, GPL address information etc.
+ Update the copyright information in set of files, possibly recursively,
+ matching content criteria. The updating affects copyright year, GPL address
+ information etc.

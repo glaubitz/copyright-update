@@ -14,5 +14,3 @@ override_dh_auto_install:
 
 %:
 	dh $@
-
-# End of file

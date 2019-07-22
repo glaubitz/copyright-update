@@ -1,4 +1,4 @@
-Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0
 Upstream-Name: copyright-update
 Upstream-Contact: Jari Aalto <jari.aalto@cante.net>
 Source: https://github.com/jaalto/project--copyright-update
@@ -6,13 +6,12 @@ X-Upstream-Vcs: git clone https://github.com/jaalto/project--copyright-update.gi
 X-Upstream-Bugs: https://github.com/jaalto/project--copyright-update/issues
 
 Files: *
-Copyright:
- 2000-2016 Jari Aalto <jari.aalto@cante.net>
+Copyright: 2001-2016 Jari Aalto <jari.aalto@cante.net>
 License: GPL-2+
 
 Files: debian/*
-Copyright:
- 2010-2016 Jari Aalto <jari.aalto@cante.net>
+Copyright: 2010-2016 Jari Aalto <jari.aalto@cante.net>
+           2019      Pedro Vaz de Mello de Medeiros <pedro.medeiros@gmail.com>
 License: GPL-2+
 
 License: GPL-2+

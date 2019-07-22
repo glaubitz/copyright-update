@@ -1,0 +1,97 @@
+Description: Fixed spelling in application and manpage.
+Author: Pedro Vaz de Mello de Medeiros <pedro.medeiros@gmail.com>
+Last-Update: 2019-07-23
+--- copyright-update-2016.1018.orig/bin/copyright-update.1
++++ copyright-update-2016.1018/bin/copyright-update.1
+@@ -181,7 +181,7 @@ In automatic mode, the author's name is
+ \&\s-1NAME\s0 and only lines matching 'Copyright.*$NAME' are affected. If \s-1NAME\s0
+ is not set, read information from \s-1EMAIL.\s0
+ .Sp
+-If neither \s-1NAME\s0 nor \s-1EMAIL\s0 exists in evenvironemt, or if their values
++If neither \s-1NAME\s0 nor \s-1EMAIL\s0 exists in environment, or if their values
+ are not in a recognizable formats (see section \s-1ENVIRONMENT\s0), this
+ options does nothing.
+ .Sp
+@@ -196,7 +196,7 @@ Turn on debug. Level can be in range 0\-
+ .IP "\fB\-f, \-\-fsf\-address\fR" 4
+ .IX Item "-f, --fsf-address"
+ Change License paragraphs that refer to \s-1FSF\s0 address. The \s-1FSF\s0's current
+-recommendation is to redirect inquiries about licences to their \s-1URL.\s0
++recommendation is to redirect inquiries about licenses to their \s-1URL.\s0
+ .Sp
+ Effectively replace paragraphs:
+ .Sp
+@@ -258,14 +258,14 @@ This option is applied after possible \f
+ .IX Item "-y, --year YEAR"
+ Update files using \s-1YEAR.\s0 Value must be four digits.
+ .Sp
+-The default operation is to use currect year, so this option is not
++The default operation is to use current year, so this option is not
+ necessary in normal use. Use case: you plan to take a long holiday
+ before year's end and want to update the next year's value beforehand.
+ .IP "\fB\-Y, \-\-no\-year\fR" 4
+ .IX Item "-Y, --no-year"
+ Disable updating year.
+-.SS "Miscellaneus options"
+-.IX Subsection "Miscellaneus options"
++.SS "Miscellaneous options"
++.IX Subsection "Miscellaneous options"
+ .IP "\fB\-h, \-\-help\fR" 4
+ .IX Item "-h, --help"
+ Display help.
+--- copyright-update-2016.1018.orig/bin/copyright-update.pl
++++ copyright-update-2016.1018/bin/copyright-update.pl
+@@ -204,7 +204,7 @@ Turn on debug. Level can be in range 0-1
+ =item B<-f, --fsf-address>
+ 
+ Change License paragraphs that refer to FSF address. The FSF's current
+-recommendation is to redirect inquiries about licences to their URL.
++recommendation is to redirect inquiries about licenses to their URL.
+ 
+ Effectively replace paragraphs:
+ 
+@@ -270,7 +270,7 @@ This option is applied after possible B<
+ 
+ Update files using YEAR. Value must be four digits.
+ 
+-The default operation is to use currect year, so this option is not
++The default operation is to use current year, so this option is not
+ necessary in normal use. Use case: you plan to take a long holiday
+ before year's end and want to update the next year's value beforehand.
+ 
+@@ -280,7 +280,7 @@ Disable updating year.
+ 
+ =back
+ 
+-=head2 Miscellaneus options
++=head2 Miscellaneous options
+ 
+ =over 4
+ 
+@@ -599,7 +599,7 @@ sub HandleCommandLineArgs ()
+ 
+     if ( $OPT_LINE_REGEXP  and  $OPT_AUTOMATIC )
+     {
+-	die "$id: option --auto cannot be used togethet with --line";
++	die "$id: option --auto cannot be used together with --line";
+     }
+ 
+     if ( $OPT_AUTOMATIC )
+@@ -655,7 +655,7 @@ sub HandleCommandLineArgs ()
+ #
+ #   RETURN VALUES
+ #
+-#       $string         File content or empty if no chnages.
++#       $string         File content or empty if no changes.
+ #
+ # ****************************************************************************
+ 
+@@ -961,7 +961,7 @@ sub wanted ()
+     if ( $dir =~ m,$DEFAULT_PATH_EXCLUDE,o )
+     {
+ 	$File::Find::prune = 1;
+-	$debug  and  print "$id: DEfault path exclude: $dir\n";
++	$debug  and  print "$id: Default path exclude: $dir\n";
+ 	return;
+     }
+ 

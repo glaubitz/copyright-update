@@ -1,3 +1,23 @@
+copyright-update (2016.1018-3) unstable; urgency=medium
+
+  * QA upload.
+  * Set Debian QA Group as maintainer. (see #920063)
+  * Added tests (CI).
+  * Using new DH level format. Consequently:
+      - debian/compat: removed.
+      - debian/control: changed from 'debhelper' to 'debhelper-compat' in
+        Build-Depends field and bumped level to 12.
+  * debian/control:
+      - Bumped Standards-Version to 4.4.0.
+      - Set Multi-Arch: foreign.
+  * debian/copyright: using https in Format field and fixed upstream date
+      in Copyright field.
+  * debian/patches
+      - (10): New. Fixed typos in manual page and application messages.
+  * debian/watch: bumped version to 4.
+
+ -- Pedro Vaz de Mello de Medeiros <pedro.medeiros@gmail.com>  Mon, 22 Jul 2019 20:11:18 -0300
+
 copyright-update (2016.1018-2) unstable; urgency=medium
 
   * debian/watch
