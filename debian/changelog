@@ -1,3 +1,12 @@
+copyright-update (2016.1018-4) unstable; urgency=medium
+
+  * QA upload.
+  * debian/control: Update Vcs-* fields to use Debian GitLab.
+  * debian/control: Bump Standards-Version to 4.5.1.
+  * debian/control: Bump debhelper compat to v13.
+
+ -- Boyuan Yang <byang@debian.org>  Fri, 12 Feb 2021 12:16:58 -0500
+
 copyright-update (2016.1018-3) unstable; urgency=medium
 
   * QA upload.
