@@ -3,7 +3,7 @@ Section: devel
 Priority: optional
 Maintainer: Debian QA Group <packages@qa.debian.org>
 Build-Depends: debhelper-compat (= 13)
-Standards-Version: 4.5.1
+Standards-Version: 4.6.1
 Vcs-Browser: https://salsa.debian.org/debian/copyright-update
 Vcs-Git: https://salsa.debian.org/debian/copyright-update.git
 Homepage: https://github.com/jaalto/project--copyright-update
