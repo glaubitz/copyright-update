@@ -1,4 +1,4 @@
-copyright-update (2016.1018-5) UNRELEASED; urgency=medium
+copyright-update (2016.1018-5) unstable; urgency=medium
 
   * QA upload.
 
@@ -7,7 +7,7 @@ copyright-update (2016.1018-5) UNRELEASED; urgency=medium
   * Set upstream metadata fields: Bug-Database, Bug-Submit, Repository-Browse.
   * Update standards version to 4.6.1, no changes needed.
 
- -- Jelmer Vernooĳ <jelmer@debian.org>  Wed, 02 Nov 2022 21:49:39 +0000
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Wed, 02 Nov 2022 21:49:41 +0000
 
 copyright-update (2016.1018-4) unstable; urgency=medium
 
