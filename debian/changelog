@@ -1,3 +1,12 @@
+copyright-update (2016.1018-5) UNRELEASED; urgency=medium
+
+  [ Debian Janitor ]
+  * Use correct machine-readable copyright file URI.
+  * Set upstream metadata fields: Bug-Database, Bug-Submit, Repository-Browse.
+  * Update standards version to 4.6.1, no changes needed.
+
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Wed, 02 Nov 2022 21:49:39 +0000
+
 copyright-update (2016.1018-4) unstable; urgency=medium
 
   * QA upload.
