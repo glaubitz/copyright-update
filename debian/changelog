@@ -1,5 +1,7 @@
 copyright-update (2016.1018-5) UNRELEASED; urgency=medium
 
+  * QA upload.
+
   [ Debian Janitor ]
   * Use correct machine-readable copyright file URI.
   * Set upstream metadata fields: Bug-Database, Bug-Submit, Repository-Browse.
