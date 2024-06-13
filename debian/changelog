@@ -1,3 +1,12 @@
+copyright-update (2016.1018-6) unstable; urgency=medium
+
+  * QA upload.
+  * debian/salsa-ci.yml: Add to provide CI tests for Salsa.
+  * debian/tests/control: Add "tests.sh".
+  * debian/tests/tests.sh: New test script.
+
+ -- Hermann Reuter <hermannreuter37@gmail.com>  Wed, 12 Jun 2024 23:03:57 -0300
+
 copyright-update (2016.1018-5) unstable; urgency=medium
 
   * QA upload.
