@@ -35,7 +35,7 @@ else
 fi
 
 echo " " >  testfile_empty
-copyright-update -d testfile_empty > output_empty
+copyright-update -D testfile_empty > output_empty
 
 if grep -q "WARN: empty file" output_empty; then
     echo "Check empty file is OK"
