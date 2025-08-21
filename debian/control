@@ -1,7 +1,7 @@
 Source: copyright-update
 Section: devel
 Priority: optional
-Maintainer: Debian QA Group <packages@qa.debian.org>
+Maintainer: John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.6.1
 Vcs-Browser: https://salsa.debian.org/debian/copyright-update
