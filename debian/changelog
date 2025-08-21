@@ -1,3 +1,27 @@
+copyright-update (2025.0404-1) unstable; urgency=medium
+
+  * New upstream release
+    - Update URLs from Freecode to Github
+    - Point URLs to Github
+    - Update copyright years
+    - make doc
+    - Update copyright years
+    - copyright-update.pl: (Help::=pod): proof read and correct
+    - make doc
+    - bin/copyright-update.pl: update layout
+    - bin/copyright-update.pl: perlcritic correctons
+    - bin/copyright-update.pl: (Help): ignore system call error
+    - make doc
+    - Update copyright years
+    - bin/copyright-update.pl: (HandleFile): add comment about nested functions
+    - bin/copyright-update.pl: (Initialize): rm OUTPUT_AUTOFLUSH
+  * Drop 10-spelling-errors.patch, applied upstream
+  * Set myself as maintainer in debian/control
+  * Update Standards-Version to 4.7.2 in debian/control
+  * Update test.sh to use '-D' instead of '-d' for setting debug level
+
+ -- John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>  Thu, 21 Aug 2025 17:32:46 +0200
+
 copyright-update (2016.1018-6) unstable; urgency=medium
 
   * QA upload.
